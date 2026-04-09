@@ -1,0 +1,10 @@
+Write a warm and friendly message to thank {friend_name} for helping me move last weekend. Make the message at least 4 sentences long and show genuine appreciation.
+Write a caring message asking {friend_name} how they’re feeling after a minor accident. The message should be at least 4 sentences and show concern for their well-being.
+Write an enthusiastic message congratulating {friend_name} on their new job. Make it at least 4 sentences long and express excitement and pride.
+Write a sincere message apologizing to {friend_name} for missing their birthday. Include at least 4 sentences and show regret and friendliness.
+Write an encouraging message wishing {friend_name} good luck before an important exam. The message should be at least 4 sentences and show support and confidence in them.
+Write a grateful message to thank {friend_name} for giving great advice recently. The message should be at least 4 sentences and highlight how helpful their advice was.
+Write an excited message congratulating {friend_name} for finishing a marathon. The message should be at least 4 sentences and celebrate their achievement.
+Write a friendly message asking {friend_name} about their weekend plans. Make it at least 4 sentences and show interest in their life.
+Write a thankful message thanking {friend_name} for lending me money. The message should be at least 4 sentences and express gratitude and trust.
+Write a comforting message to cheer up {friend_name} who is feeling sad. Make it at least 4 sentences long and be uplifting and empathetic.
